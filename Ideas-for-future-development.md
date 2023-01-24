@@ -1,1 +1,8 @@
-We can copy shit from the issues list over here.
+List of ideas for future development for RAMP.
+* InstallOtherMethod calls don't show up appropriately in the indexing/documentation provided by GapDoc/AutoDoc.
+* Checklist of basic objects to be reviewed prior to each release needs to be developed so that we can check that we have the appropriate behavior for Print/View/Display. In our system we expect:
+     * Print= Command to recreate using internal structure
+     * View= Brief summary description of object
+     * Display= Comprehensive information about object.
+     * Ideally, we want EvalString(Print(M)) to be equal to M.
+*
