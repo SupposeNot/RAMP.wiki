@@ -6,3 +6,5 @@ List of ideas for future development for RAMP.
      * Display= Comprehensive information about object.
      * Ideally, we want EvalString(Print(M)) to be equal to M.
 * Develop code for handling infinite posets. Idea here would be to have the partial order defined by a function on a non-finite set in some suitable manner.
+* Graded posets that aren't P2.
+* 2D and 3D crystallographic groups. The idea here is to make matrix representations for polyhedral realizations accessible, possibly also incorporate, e.g., Ferris' catalog of fully transitive polyhedra.
