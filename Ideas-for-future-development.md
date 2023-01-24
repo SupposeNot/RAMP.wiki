@@ -5,4 +5,4 @@ List of ideas for future development for RAMP.
      * View= Brief summary description of object
      * Display= Comprehensive information about object.
      * Ideally, we want EvalString(Print(M)) to be equal to M.
-*
+* Develop code for handling infinite posets. Idea here would be to have the partial order defined by a function on a non-finite set in some suitable manner.
