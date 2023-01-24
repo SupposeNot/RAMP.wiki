@@ -10,3 +10,4 @@ List of ideas for future development for RAMP.
 * 2D and 3D crystallographic groups. The idea here is to make matrix representations for polyhedral realizations accessible, possibly also incorporate, e.g., Ferris' catalog of fully transitive polyhedra.
 * InfoRamp enhancements: Looks like it would be a good idea to add `Info(InfoRamp, 1, "here's a message")` items to a whole bunch of our functions to explain to users why things are failing.
 * Add functionality for more topological features, such as *IsHyperbolic*, *IsProjective*. Other things as we learn about them.
+* Add the ability to label vertices, faces, and other subunits (See closed issue #172 for more notes)
