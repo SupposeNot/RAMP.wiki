@@ -12,3 +12,4 @@ List of ideas for future development for RAMP.
 * Add functionality for more topological features, such as *IsHyperbolic*, *IsProjective*. Other things as we learn about them.
 * Add the ability to label vertices, faces, and other subunits (See closed issue #172 for more notes)
 * Add a bunch of our own graph stuff. Grape fights us sometimes when we want edge labels (i.e. almost always).
+* After we have a better developed way of representing k-orbit maniplexes, it would be nice for AutomorphismGroupFpGroup to make a group with a "standard" presentation, based on the symmetry type graph.
